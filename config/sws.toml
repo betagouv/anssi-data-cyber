@@ -1,0 +1,4 @@
+[[advanced.rewrites]]
+source = "/**"
+destination = "https://messervices.cyber.gouv.fr/observatoire"
+redirect = 301

@@ -1,0 +1,1 @@
+Ce dépôt est un [static-web-server](https://static-web-server.net/) déployé afin de rediriger le trafic vers [l'observatoire MesServicesCyber](https://messervices.cyber.gouv.fr/observatoire).
